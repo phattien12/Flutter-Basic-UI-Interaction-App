@@ -4,31 +4,6 @@
 A collection of fundamental Flutter exercises demonstrating UI design, state management, and user interaction.
 </p>
 
-<style>
-.section {
-  background-color: #f6f8fa;
-  padding: 16px;
-  border-radius: 10px;
-  margin-bottom: 20px;
-}
-.feature-box {
-  background-color: #ffffff;
-  padding: 10px;
-  border-left: 4px solid #4CAF50;
-  margin-bottom: 8px;
-  border-radius: 6px;
-}
-.code {
-  background-color: #0d1117;
-  color: #c9d1d9;
-  padding: 10px;
-  border-radius: 6px;
-  font-family: monospace;
-}
-</style>
-
----
-
 ## 🚀 Overview
 
 This project demonstrates core concepts in Flutter development including:
